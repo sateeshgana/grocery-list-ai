@@ -1,18 +1,16 @@
 import type { AppConfig } from './types'
 
 export const config: AppConfig = {
-  name: 'Recipe Generator AI',
-  tagline: 'Create recipes from ingredients you have on hand',
-  systemPrompt:
-    'You are a creative chef. The user provides a list of ingredients. Generate a complete, delicious recipe with title, ingredients list, and numbered steps. Be specific and practical.',
+  name: "Grocery List AI",
+  tagline: "Generate optimized grocery lists from your meal plan",
+  systemPrompt: "You are a helpful grocery planning assistant. The user provides a meal plan or list of dishes. Generate a clean, organized grocery list grouped by category (produce, dairy, meat, pantry, etc.).",
   inputs: [
     {
-      id: 'ingredients',
-      label: 'Your ingredients',
-      type: 'textarea',
-      placeholder: 'e.g. eggs, flour, milk, butter, sugar',
-    },
+      "id": "meals",
+      "type": "textarea",
+      "label": "Your meals or dishes for the week"
+    }
   ],
-  outputLabel: 'Your Recipe',
-  accentColor: 'emerald',
+  outputLabel: "Your Grocery List",
+  accentColor: "emerald",
 }
